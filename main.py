@@ -16,6 +16,8 @@ OUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
 
 def main():
+    # Byte-exact copy: the submitted image is the deliverable, so the
+    # program only places it in /output unchanged on every run.
     os.makedirs(OUT_DIR, exist_ok=True)
     shutil.copyfile(SRC, os.path.join(OUT_DIR, "entry.png"))
 
