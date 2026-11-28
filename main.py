@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Copy the finished 27 November 2026 world-news image to /output/entry.png.
 
-The image (entry.png, 1024x1024) sums up Friday 27 November 2026 in 40
-stories across 11 regions and 23 fields. See NEWS_BRIEF.md for the
+The image (entry.png, 1024x1024) sums up Friday 27 November 2026 in 37
+stories across 11 regions and 21 fields. See NEWS_BRIEF.md for the
 story list, sources and date-check exclusions. The copy is byte-exact,
 so two runs write identical bytes, and nothing is written beside the
 source file.

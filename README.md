@@ -10,8 +10,8 @@ world news in one image").
 ![entry](entry.png)
 
 `entry.png` is a 1024×1024 broadsheet summing up Friday 27 November 2026:
-40 stories across 11 regions and 23 fields, every one happened or first
-reported that day. It has three drawn leads, ten drawn cards, 27 numbered
+37 stories across 11 regions and 21 fields, every one happened or first
+reported that day. It has three drawn leads, ten drawn cards, 24 numbered
 briefs, a numbers panel, a UTC strip, a pin map for the pictured stories,
 per-story status badges (OFFICIAL / REPORTED / ON RECORD / CLAIM), and a
 date-check box naming the earlier-day stories left out.

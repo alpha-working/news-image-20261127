@@ -3,7 +3,7 @@
 Target date verified with `date`: Friday 27 November 2026.
 Rule used: a story qualifies only if it happened or was first reported on 27 Nov 2026 (any timezone). Follow-ups to earlier events are worded as the 27 Nov development only.
 
-## 40 stories used (3 leads, 10 cards, 27 briefs)
+## 37 stories used (3 leads, 10 cards, 24 briefs)
 
 ### Leads
 1. Gulf of Oman — US says it disabled a blockade runner. CENTCOM said Friday its aircraft hit the stern of Palau-flagged M/V Pacific Archer on Thursday; crew unharmed; at least 15th disclosed disabled vessel, 6th since blockade resumed. Status: OFFICIAL (US Central Command via AP, published 27 Nov). First reported 27 Nov; strike itself Thu 26 — card says so.
@@ -22,7 +22,7 @@ Rule used: a story qualifies only if it happened or was first reported on 27 Nov
 12. Tokyo — Malinin skates to a world-record 114.81. Short programme at NHK Trophy Friday beat Nathan Chen's 113.97. OFFICIAL (ISU via Reuters/AP).
 13. Bogor — Indonesia ends search for 14 trapped miners. Search called off 20:00 local Friday 27 Nov; 13 dead, 14 still missing after flooded illegal gold mine. OFFICIAL (Basarnas via AFP).
 
-### Briefs 14–40
+### Briefs 14–37
 14. Brussels — EU summit ends without budget deal; Ukraine loan decision put off to 17–18 Dec European Council; 24 states backed €45bn loan proposal. Outcome reported early 27 Nov.
 15. London — UK benefits sites taken offline after cyber incident. DWP notice published 2026-11-27T08:11Z; payments unaffected. OFFICIAL (gov.uk).
 16. Madrid — Campaign ends; Spain votes Sunday 29 Nov. Preview only, not a 27 Nov result.
@@ -47,13 +47,16 @@ Rule used: a story qualifies only if it happened or was first reported on 27 Nov
 35. World — ESA's Hera finds debris at Didymos. Reported 27 Nov.
 36. World — Gukesh–Sindarov Game 3 drawn; match level 1.5–1.5. 27 Nov.
 37. United States — Producer Gerald R. Molen dies aged 91. Reported 27 Nov.
+
+Stories 38–40 were verified for 27 Nov but are not in the image; they are
+kept here as research record only, left out so the 24 briefs stay legible.
 38. DR Congo — WHO updates its Ebola response recommendations for the Bundibugyo virus epidemic in the DRC, urging faster vaccine/treatment trials and safer access for response teams. WHO announcement reported 27 Nov (Xinhua, Geneva, Nov 27); over 12,000 cases and 5,900 deaths reported in the DRC as of 24 Nov. OFFICIAL (WHO).
 39. United States — OpenAI files counterclaims against Apple in California federal court, alleging trade-secret theft via a rehired former employee and pressure on shared suppliers; Apple denies the claims. Filed Friday 27 Nov. REPORTED (Reuters).
 40. Tokyo — Core CPI rises 2.9% year on year in November, a 16-month high, bolstering the case for a December BoJ rate hike. Data released Friday 27 Nov. OFFICIAL (govt data via Reuters).
 
 ## Counts
-- Regions (11): Europe 7, E. Europe 4, Middle East 4, Africa 3, South Asia 3, East Asia 3, SE Asia 1, Oceania 2, N. America 7, Latin America 2, World 4 = 40.
-- Fields (23): war, markets, election, defence, budget, justice, rights, hunger, politics, sport, disaster, cyber, diplomacy, economy, retail, aviation, sanctions, energy, science, film, law, health, tech.
+- Regions (11): Europe 7, E. Europe 4, Middle East 4, Africa 2, South Asia 3, East Asia 2, SE Asia 1, Oceania 2, N. America 6, Latin America 2, World 4 = 37.
+- Fields (21): war, markets, election, defence, budget, justice, rights, hunger, politics, sport, disaster, cyber, diplomacy, economy, retail, aviation, sanctions, energy, science, film, law.
 
 ## UTC strip (only verified times)
 - 07:45 Brent $97.71 · 08:11 UK benefits offline · 12:00 Brazil jobs data · 13:00 Norse stops flying · 23:30 Black Friday $9.7bn
